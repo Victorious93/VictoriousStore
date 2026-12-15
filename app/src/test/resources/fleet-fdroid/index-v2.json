@@ -1,0 +1,1179 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Victorious93 Fleet"
+    },
+    "description": {
+      "en-US": "Android apps from the Victorious93 fleet, rebuilt from GitHub releases."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "1a8742ab680b9c9d0d9de65b5ea86d022a21a6d9efca044b12ce620c56a28896",
+        "size": 832
+      }
+    },
+    "address": "https://victorious93.github.io/fleet-fdroid/repo",
+    "timestamp": 1797121063000,
+    "categories": {
+      "fleet-fdroid": {
+        "name": {
+          "en-US": "fleet-fdroid"
+        }
+      }
+    }
+  },
+  "packages": {
+    "ai.droidcommand.app": {
+      "metadata": {
+        "added": 1797121015000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121015000,
+        "name": {
+          "en-US": "DroidCommand AI"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/ai.droidcommand.app.111.png",
+            "sha256": "30624326d92edc0a133cd71eed48d8aebb5876422f88d65ea0accc9759d6d941",
+            "size": 3053
+          }
+        },
+        "preferredSigner": "880051a6d95d38dd8d81e1931e1705480387d593c30943539968e6ef11a0c84d"
+      },
+      "versions": {
+        "d2a58f7c0b9fac1d7db8e9c2e7b935070092c377bd37fae8669536b159226816": {
+          "added": 1797121015000,
+          "file": {
+            "name": "/droidcommand-AI-v0.1.11.apk",
+            "sha256": "d2a58f7c0b9fac1d7db8e9c2e7b935070092c377bd37fae8669536b159226816",
+            "size": 404247134
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.11",
+            "versionCode": 111,
+            "usesSdk": {
+              "minSdkVersion": 28,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "880051a6d95d38dd8d81e1931e1705480387d593c30943539968e6ef11a0c84d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "com.termux.permission.RUN_COMMAND"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WRITE_SECURE_SETTINGS"
+              },
+              {
+                "name": "android.permission.WRITE_SETTINGS"
+              },
+              {
+                "name": "ai.edlcommander.companion.permission.BIND_COMPANION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "ai.droidcommand.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ai.edlcommander.companion": {
+      "metadata": {
+        "added": 1797120997000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797120997000,
+        "name": {
+          "en-US": "EDL Commander"
+        },
+        "preferredSigner": "e560b692bde6519eb7cbb52ce4dc915a19e441a01a5d03688271ac99788a58c8"
+      },
+      "versions": {
+        "00872116ea5bca3257c99c0e973874e86486fdb370a9a6328dc01075b4e5c2b3": {
+          "added": 1797120997000,
+          "file": {
+            "name": "/EDL-Commander-v0.1.0-debug.apk",
+            "sha256": "00872116ea5bca3257c99c0e973874e86486fdb370a9a6328dc01075b4e5c2b3",
+            "size": 10862403
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "0.2.0-phase3",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "e560b692bde6519eb7cbb52ce4dc915a19e441a01a5d03688271ac99788a58c8"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "ai.edlcommander.companion.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ai.rootforge.os.debug": {
+      "metadata": {
+        "added": 1797121015000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121015000,
+        "name": {
+          "en-US": "RootForge OS"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/ai.rootforge.os.debug.2.png",
+            "sha256": "9c6805a0c80fefe4eb0ecc6e7af64639e5456e4161e76f44ace4bc1eb9475e3f",
+            "size": 3467
+          }
+        },
+        "preferredSigner": "777ac7008705a8b4b893acef0e03e91c7f4952c952feb26e06d790b91486646f"
+      },
+      "versions": {
+        "ff6993f3b050af309196c9f9bed3911a83f32e36725c2d648b42bde99392b2ca": {
+          "added": 1797121015000,
+          "file": {
+            "name": "/rootforge-os-v0.3.1.apk",
+            "sha256": "ff6993f3b050af309196c9f9bed3911a83f32e36725c2d648b42bde99392b2ca",
+            "size": 18962457
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.3.0-debug",
+            "versionCode": 2,
+            "features": [
+              {
+                "name": "android.hardware.usb.host"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "777ac7008705a8b4b893acef0e03e91c7f4952c952feb26e06d790b91486646f"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "com.termux.permission.RUN_COMMAND"
+              },
+              {
+                "name": "ai.victorsuite.permission.DESKTOP_MODE"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              },
+              {
+                "name": "ai.rootforge.os.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ai.victorious.filemanager.debug": {
+      "metadata": {
+        "added": 1797121008000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121008000,
+        "name": {
+          "en-US": "VictorFiles"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/ai.victorious.filemanager.debug.2.png",
+            "sha256": "84ec9c4255cea33dca04983a7c20c8aa05d8d4d770dce00e77843d8c0115f224",
+            "size": 4765
+          }
+        },
+        "preferredSigner": "8c1fe3c9e534f27105c0688f4528d77e4711ae0a79dd08d1e85930b9e94885f2"
+      },
+      "versions": {
+        "11f002482269eb32f7ef44fe54ce7498f1dcb800ec4c8544836d1f315e364c75": {
+          "added": 1797121008000,
+          "file": {
+            "name": "/File-Manager-v0.1.2.apk",
+            "sha256": "11f002482269eb32f7ef44fe54ce7498f1dcb800ec4c8544836d1f315e364c75",
+            "size": 53863740
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.1-debug",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "8c1fe3c9e534f27105c0688f4528d77e4711ae0a79dd08d1e85930b9e94885f2"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "ai.victorious.filemanager.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.gps": {
+      "metadata": {
+        "added": 1797120997000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797120997000,
+        "name": {
+          "en-US": "VictorGPS"
+        },
+        "preferredSigner": "38aeb4f2b9a640c546fb5ddc45ea79be8e89bc2c769d3c87b64bf97a27b03849"
+      },
+      "versions": {
+        "adc0d1e29689eef458e13efeed658bbb2f48f408c8484ea24f040182b876592e": {
+          "added": 1797120997000,
+          "file": {
+            "name": "/victorgps-v0.1.0-debug.apk",
+            "sha256": "adc0d1e29689eef458e13efeed658bbb2f48f408c8484ea24f040182b876592e",
+            "size": 10410957
+          },
+          "manifest": {
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "38aeb4f2b9a640c546fb5ddc45ea79be8e89bc2c769d3c87b64bf97a27b03849"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.ACCESS_MOCK_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.victorious.gps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.keyboard.debug": {
+      "metadata": {
+        "added": 1797121016000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121016000,
+        "name": {
+          "en-US": "Victorious Keyboard Debug"
+        },
+        "preferredSigner": "471ead6b3f967ef3c863ef4908748b3be363f91d750bfdb1e92805bcf16baf4f"
+      },
+      "versions": {
+        "796b764af7e94c82213b1bbef10a4d7634c65fcf54148be16488369000a1363e": {
+          "added": 1797121016000,
+          "file": {
+            "name": "/Victorious-Keyboard-v0.1.0-debug-40ff9765.apk",
+            "sha256": "796b764af7e94c82213b1bbef10a4d7634c65fcf54148be16488369000a1363e",
+            "size": 46391287
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "x86_64"
+            ],
+            "versionName": "0.1.0-debug+40ff976",
+            "versionCode": 151,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "471ead6b3f967ef3c863ef4908748b3be363f91d750bfdb1e92805bcf16baf4f"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "com.victorious.keyboard.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.launch": {
+      "metadata": {
+        "added": 1797121002000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121002000,
+        "name": {
+          "en-US": "VictorLaunch"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.launch.1.png",
+            "sha256": "ab51652f96dfa7402f89020419a3eb516b83cf85c12624dba1a7e546edd91e3c",
+            "size": 2784
+          }
+        },
+        "preferredSigner": "b99aafe2c1418b5d64aa0d4bac61fcf7a7ba814435e0ef89e8aa55be564e4a69"
+      },
+      "versions": {
+        "9469ffb1935d32bba633cc3b0944fd6c7cc1ddecab5090a24e2cee289b3d2be9": {
+          "added": 1797121002000,
+          "file": {
+            "name": "/victorlaunch-debug-latest.apk",
+            "sha256": "9469ffb1935d32bba633cc3b0944fd6c7cc1ddecab5090a24e2cee289b3d2be9",
+            "size": 20863163
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "b99aafe2c1418b5d64aa0d4bac61fcf7a7ba814435e0ef89e8aa55be564e4a69"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.EXPAND_STATUS_BAR"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.WRITE_SECURE_SETTINGS"
+              },
+              {
+                "name": "android.permission.READ_LOGS"
+              },
+              {
+                "name": "com.victorious.launch.permission.READ_FLEET_THEME"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "com.termux.permission.RUN_COMMAND"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.victorious.launch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.mango": {
+      "metadata": {
+        "added": 1797121002000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121002000,
+        "name": {
+          "en-US": "VictorMango"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.mango.1.png",
+            "sha256": "f64bffd12880c97be4f76cde3c9b9cac34a61c1226d298f84c2a18b7a4a71cc6",
+            "size": 2732
+          }
+        },
+        "preferredSigner": "0802d94cbbcbc3f80c9d2fc530579e5bbde226ac7c40f452310ca10adaecfe55"
+      },
+      "versions": {
+        "9f5e918c6e38ba114c9df0391cd80dc438b95314a597f23d4324d17118ffaa05": {
+          "added": 1797121002000,
+          "file": {
+            "name": "/victormango-v0.1.0-debug.apk",
+            "sha256": "9f5e918c6e38ba114c9df0391cd80dc438b95314a597f23d4324d17118ffaa05",
+            "size": 17456221
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "0802d94cbbcbc3f80c9d2fc530579e5bbde226ac7c40f452310ca10adaecfe55"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.victorious.mango.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.match": {
+      "metadata": {
+        "added": 1797121000000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121000000,
+        "name": {
+          "en-US": "MatchVictorious"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.match.11.png",
+            "sha256": "2538328abc22664b2b914a2445f178f730c8c75b69b6206bc0ec14b357fa29ad",
+            "size": 4554
+          }
+        },
+        "preferredSigner": "6561ede9d31542cd057ed21c9bfb9360584e3d9ab4276b9ff729d330d382d7cf"
+      },
+      "versions": {
+        "09a0ef56c85b7020fc46143a4752eff9a6458386da7aac82f88f2f52066dcfba": {
+          "added": 1797121000000,
+          "file": {
+            "name": "/matchvictorious-v0.1.0-debug.apk",
+            "sha256": "09a0ef56c85b7020fc46143a4752eff9a6458386da7aac82f88f2f52066dcfba",
+            "size": 116096155
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi",
+              "armeabi-v7a",
+              "mips",
+              "mips64",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.11.0",
+            "versionCode": 11,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6561ede9d31542cd057ed21c9bfb9360584e3d9ab4276b9ff729d330d382d7cf"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "com.victorious.match.permission.FLEET_CONTROL"
+              },
+              {
+                "name": "com.android.vending.BILLING"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.google.android.c2dm.permission.RECEIVE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              },
+              {
+                "name": "com.victorious.match.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.mesh": {
+      "metadata": {
+        "added": 1797121001000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121001000,
+        "name": {
+          "en-US": "Victorious Mesh"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.mesh.298856610.png",
+            "sha256": "91829a3bea9e5727cfbdbb342a4ac571829ae9e360a69231484439aed5b4f711",
+            "size": 3956
+          }
+        },
+        "preferredSigner": "f4c925b8e80b55ab83e60413ee498657df8503bb30d81f9f1743f22bf536b9f4"
+      },
+      "versions": {
+        "c80a37cfc91d1316d70bd2c423cc6add35a23c1cdde8b861464f8e0224013b01": {
+          "added": 1797121001000,
+          "file": {
+            "name": "/victorious-mesh-v0.1.0-debug.apk",
+            "sha256": "c80a37cfc91d1316d70bd2c423cc6add35a23c1cdde8b861464f8e0224013b01",
+            "size": 68705716
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "1.105.4-t689a0c155-g7e85ccd0d",
+            "versionCode": 298856610,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "f4c925b8e80b55ab83e60413ee498657df8503bb30d81f9f1743f22bf536b9f4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.victorious.mesh.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.pyraclaw": {
+      "metadata": {
+        "added": 1797120996000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797120996000,
+        "name": {
+          "en-US": "Pyra Claw"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.pyraclaw.1.png",
+            "sha256": "2105d5e81aa60df772a4038f4666d2b485aa6423e58a5a8f66d949c740b5e8f9",
+            "size": 3867
+          }
+        },
+        "preferredSigner": "633a9607e2c65ec758de34ccb381e421c423a5186507f5b88add976150159a8c"
+      },
+      "versions": {
+        "0bf31266412000c1c65e082c2a6555d2a570180c86a983a18887f2e876aae694": {
+          "added": 1797120996000,
+          "file": {
+            "name": "/pyra-claw-v0.1.0-debug.apk",
+            "sha256": "0bf31266412000c1c65e082c2a6555d2a570180c86a983a18887f2e876aae694",
+            "size": 17460418
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "633a9607e2c65ec758de34ccb381e421c423a5186507f5b88add976150159a8c"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.victorious.pyraclaw.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.sms": {
+      "metadata": {
+        "added": 1797121005000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121005000,
+        "name": {
+          "en-US": "VictorSMS"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.sms.400.png",
+            "sha256": "5d8d7dac62a36f12dbe44ddfd03417839f48ef621b5af0d77dab8648a772e908",
+            "size": 4938
+          }
+        },
+        "preferredSigner": "ba81f5c76e2c5904e8a0e50c8067a2a16c2314862f13da7f4967948a53e7d17a"
+      },
+      "versions": {
+        "05fd90f2b43450027bf966d682779c56e355abebcfcd09a794c3dc9a67ffb1b2": {
+          "added": 1797121005000,
+          "file": {
+            "name": "/victorsms-v0.4.0.apk",
+            "sha256": "05fd90f2b43450027bf966d682779c56e355abebcfcd09a794c3dc9a67ffb1b2",
+            "size": 95366869
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.4.0",
+            "versionCode": 400,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ba81f5c76e2c5904e8a0e50c8067a2a16c2314862f13da7f4967948a53e7d17a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.SEND_SMS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_SMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "android.permission.READ_CALL_LOG"
+              },
+              {
+                "name": "android.permission.READ_CONTACTS"
+              },
+              {
+                "name": "android.permission.MANAGE_OWN_CALLS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.READ_SMS"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_MMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_WAP_PUSH"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.google.android.c2dm.permission.RECEIVE"
+              },
+              {
+                "name": "com.victorious.sms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.spoof": {
+      "metadata": {
+        "added": 1797121007000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121007000,
+        "name": {
+          "en-US": "VictorSpoof"
+        },
+        "preferredSigner": "a484622b7e86e1d9f804566eb7892dee3c64eb8eb9139e0425bc65f3efd0ffee"
+      },
+      "versions": {
+        "e6234f5661cd07bd34f685245d894855b2f58c4bf170519b76fd9e0e21cf9125": {
+          "added": 1797121007000,
+          "file": {
+            "name": "/victorspoof-v0.1.1-debug.apk",
+            "sha256": "e6234f5661cd07bd34f685245d894855b2f58c4bf170519b76fd9e0e21cf9125",
+            "size": 53003548
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.0",
+            "versionCode": 2,
+            "features": [
+              {
+                "name": "android.hardware.microphone"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "a484622b7e86e1d9f804566eb7892dee3c64eb8eb9139e0425bc65f3efd0ffee"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.READ_CONTACTS"
+              },
+              {
+                "name": "android.permission.MANAGE_OWN_CALLS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "com.victorious.spoof.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.victorious.taskbar": {
+      "metadata": {
+        "added": 1797121003000,
+        "categories": [
+          "fleet-fdroid"
+        ],
+        "lastUpdated": 1797121003000,
+        "name": {
+          "en-US": "VictorTaskbar"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/icons/com.victorious.taskbar.1.png",
+            "sha256": "55cbd3545d2beef58807b1e37bc39fee46c1bdf7035b71aaa2f2fcc731ab716d",
+            "size": 3433
+          }
+        },
+        "preferredSigner": "4f58a5c575935e103b1f73c07ad2e00aff64577627711b77967937d5fc3bc292"
+      },
+      "versions": {
+        "4d6578898023fab7718c95b737303cf261c81ae7530428419cc49da5ac61b2ab": {
+          "added": 1797121003000,
+          "file": {
+            "name": "/victortaskbar-v0.1.0-debug.apk",
+            "sha256": "4d6578898023fab7718c95b737303cf261c81ae7530428419cc49da5ac61b2ab",
+            "size": 12387803
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "4f58a5c575935e103b1f73c07ad2e00aff64577627711b77967937d5fc3bc292"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "com.victorious.taskbar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
