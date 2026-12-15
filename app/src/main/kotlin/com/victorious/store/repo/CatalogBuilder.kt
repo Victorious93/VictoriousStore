@@ -49,7 +49,7 @@ object CatalogBuilder {
                     signerSha256 = v.manifest.signer?.sha256.orEmpty().filter { SHA256_HEX.matches(it) }.map { it.lowercase() },
                     permissions = v.manifest.usesPermission.map { it.name },
                     abis = v.manifest.nativecode,
-                    channel = v.releaseChannels.firstOrNull() ?: CatalogApp.CHANNEL_STABLE,
+                    channel = v.releaseChannels.firstOrNull { it.isNotBlank() } ?: CatalogApp.CHANNEL_UNSPECIFIED,
                 )
             }
         if (versions.isEmpty()) return null

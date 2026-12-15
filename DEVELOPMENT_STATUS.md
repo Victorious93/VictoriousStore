@@ -20,12 +20,12 @@ Built by Victorious. Status words: **Requested**, **Proposed**, **Implemented**,
 ## Known limits
 
 - Downloads only run while the app is open. Background downloads, notifications and WorkManager are not built.
-- Only one APK version per app is offered (the newest stable). Channels are not built yet.
+- One APK version per app is offered: newest explicitly stable when present, otherwise newest listed. Missing channel metadata is shown as Unspecified. User-configurable channels are not built yet.
 - A downloaded file is only saved and checked. Nothing installs it, and the app signer is not checked against the signed APK yet (that needs the install step).
 
 - Only the fleet-fdroid repo is supported, and its pin is built in. Adding other repos is planned.
 - Only index-v2 is read (the repo serves it). index-v1 is not used: its jar uses SHA-1 digests.
-- APK downloads, APK hash checks, and signer-continuity checks are not built yet. The catalog already carries the APK SHA-256 and the app signer from the signed index.
+- Foreground downloads enforce the listed file size and APK SHA-256. The catalog carries the app signer, but APK signer continuity, installation, and updates are not built yet.
 - The index carries no summary, description, license or screenshots for the fleet apps today (license shows "Unknown" upstream).
 - The launcher icon is a placeholder, not the brand logo.
 - No license file is chosen yet (needs Don).

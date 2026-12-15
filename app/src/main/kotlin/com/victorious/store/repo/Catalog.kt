@@ -35,6 +35,7 @@ data class CatalogApp(
 
     companion object {
         const val CHANNEL_STABLE = "stable"
+        const val CHANNEL_UNSPECIFIED = "Unspecified"
     }
 }
 
