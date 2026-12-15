@@ -58,6 +58,11 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.core)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.serialization.json)
+    // Lottie pulls in AppCompat for its View widget (LottieAnimationView), which this
+    // Compose-only app never uses. Leaving it out keeps the APK smaller.
+    implementation(libs.lottie.compose) {
+        exclude(group = "androidx.appcompat", module = "appcompat")
+    }
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit)
