@@ -1,2 +1,101 @@
-# VictoriousStore
-Victorious Store: privacy-first Android app store for the Victorious Framework fleet (F-Droid, GitHub/GitLab releases, direct APKs)
+<p align="center">
+  <img src="docs/assets/logo.png" alt="Victorious Store: glass app grid with a V tile" width="360">
+</p>
+
+<h1 align="center">Victorious Store</h1>
+
+<p align="center"><b>A privacy-first, standalone Android app store for the Victorious Framework fleet.</b></p>
+
+<p align="center">
+  <img alt="Status: early development" src="https://img.shields.io/badge/status-early%20development-FF2BD6?style=flat-square&labelColor=0B0F1A">
+  <img alt="Platform: Android" src="https://img.shields.io/badge/platform-Android-00E5FF?style=flat-square&labelColor=0B0F1A">
+  <a href="https://victorious-framework.pages.dev"><img alt="Victorious Framework" src="https://img.shields.io/badge/Victorious-Framework-FF2BD6?style=flat-square&labelColor=0B0F1A"></a>
+</p>
+
+> **Status: early development.** There is no app and no release yet. Nothing in the
+> feature table below is **Available** until it is built, tested and verified. This README
+> will be updated as that changes.
+
+## What it is
+
+Victorious Store is meant to find, download, verify, install and update Android apps. It
+takes the practical best of [F-Droid](https://f-droid.org), [Obtainium](https://github.com/ImranR98/Obtainium)
+and [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore), and has its own identity and
+code. It is not a fork of any of them.
+
+- **Standalone.** It needs no account, no Google services and no other fleet app.
+  Fleet integrations are optional add-ons.
+- **Primary source:** the fleet's own F-Droid repository,
+  [Victorious93/fleet-fdroid](https://github.com/Victorious93/fleet-fdroid)
+  (`https://victorious93.github.io/fleet-fdroid/repo`).
+- **Verify first.** If a signature, hash or signing certificate does not check out, the
+  install is refused. There is no "install anyway" fallback that skips verification.
+
+## Features
+
+Status key: **Available** = built, tested and verified. **In progress** = work has started
+but it is not usable yet. **Planned** = not started.
+
+| Area | What it will do | Status |
+| --- | --- | --- |
+| App skeleton and fleet dark neon theme | Kotlin + Jetpack Compose + Material 3, dark by default | In progress |
+| Debug APK build in CI | GitHub Actions builds an installable debug APK | In progress |
+| fleet-fdroid catalog sync | Fetch and parse the signed F-Droid index, show the app list | In progress |
+| Repository signature and fingerprint checks | Trusted repo fingerprints, signed index checks, freshness checks | In progress |
+| App detail pages | Version, size, SHA-256, permissions, signing info, release notes | Planned |
+| Download manager | Queue, pause/resume, retry, Wi-Fi only, checksum check | Planned |
+| Standard install | Android PackageInstaller, user-confirmed, certificate continuity | Planned |
+| Update engine | Manual and scheduled checks, channels, pinning, ignore a version | Planned |
+| More sources | Other F-Droid repos, GitHub and GitLab releases, direct APK URLs | Planned |
+| Offline use | Cached catalogs, local APKs, local and LAN repos, bundle export | Planned |
+| Security center | Permissions, signer changes, tracker signatures, audit log | Planned |
+| Optional Shizuku and root install | Only with explicit, user-controlled authorization | Planned |
+| Release channels | Stable, beta, nightly, development | Planned |
+| Bundle profiles | Install a set of fleet apps in one go | Planned |
+| Fleet integrations | droidcommand-AI, VictorLinux, VictorSuite, VictorFiles, and others | Planned |
+| Multi-device management | Opt-in pairing and deployment for your own devices | Planned |
+| Self-hostable publishing tools | Index generation, staging, promotion, withdrawal | Planned |
+| Backup and migration | Inventory, repo config and favorites export | Planned |
+
+## Privacy
+
+These are design rules for the app. They are goals until the code exists and is verified.
+
+- No account needed. No Google account. No ads. No analytics SDKs.
+- No telemetry on by default. Recommendations are made on the device, without tracking.
+- HTTPS only. Repository metadata is checked for signatures and freshness.
+- Credentials are kept in the Android Keystore.
+- Any outside malware scan is optional and asks for your consent before anything is uploaded.
+- A valid signature proves integrity. It does not prove an app is safe. The app will say so.
+- No fake ratings, reviews, download counts or security scores.
+
+## Build
+
+There is no Android project in this repository yet. The first one is planned as a separate
+pull request. Planned tools: JDK 17, Android SDK 35, Gradle wrapper. This section will
+list exact commands once the project exists. Heavy builds are not run on the repo host.
+
+## Roadmap
+
+1. **Audit.** Read the fleet repos and the fleet-fdroid index. *(in progress)*
+2. **Core catalog.** App skeleton, theme, CI, signed fleet-fdroid index sync.
+3. **Downloads and standard install.**
+4. **Updates and installed-app tracking.**
+5. **Repository security and app verification.**
+6. **More sources and offline use.**
+7. **Optional Shizuku and root install.**
+8. **Fleet integrations.**
+9. **Multi-device management.**
+10. **Publishing tools.**
+11. **Polish, accessibility, performance.**
+12. **Security testing, docs and release engineering.**
+
+A reliable core store comes before advanced features.
+
+## Credits
+
+Built by **Victorious** for the [Victorious Framework](https://victorious-framework.pages.dev)
+fleet. Thanks to the F-Droid, Obtainium and Aurora Store projects for the ideas this
+project learns from.
+
+License: not chosen yet. It will be added in a separate change.
