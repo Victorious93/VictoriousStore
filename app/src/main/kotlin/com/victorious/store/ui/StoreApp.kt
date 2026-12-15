@@ -45,12 +45,26 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.victorious.store.download.DownloadUiState
+import com.victorious.store.download.DownloadViewModel
 import com.victorious.store.repo.CatalogUiState
+import com.victorious.store.repo.CatalogVersion
 import com.victorious.store.repo.CatalogViewModel
 import com.victorious.store.ui.theme.FleetColors
 import kotlinx.coroutines.launch
 
 private val WideLayoutMinWidth = 840.dp
+
+/** Everything the screens can ask the app to do, in one place. */
+class ScreenActions(
+    val onSync: () -> Unit,
+    val downloads: Map<String, DownloadUiState>,
+    val requireWifi: Boolean,
+    val onDownload: (CatalogVersion, Boolean) -> Unit,
+    val onCancel: (CatalogVersion) -> Unit,
+    val onDismiss: (CatalogVersion) -> Unit,
+    val onRequireWifiChange: (Boolean) -> Unit,
+)
 
 /**
  * App shell. Phones get a modal drawer; tablets and unfolded foldables (840dp and wider)
@@ -63,6 +77,19 @@ fun StoreApp() {
     var selected by rememberSaveable { mutableStateOf(Section.Home) }
     val catalogVm: CatalogViewModel = viewModel()
     val catalogState by catalogVm.state.collectAsStateWithLifecycle()
+    val downloadVm: DownloadViewModel = viewModel()
+    val downloads by downloadVm.states.collectAsStateWithLifecycle()
+    val requireWifi by downloadVm.requireWifi.collectAsStateWithLifecycle()
+    val actions =
+        ScreenActions(
+            onSync = catalogVm::refresh,
+            downloads = downloads,
+            requireWifi = requireWifi,
+            onDownload = { v, confirmed -> downloadVm.download(v, catalogState.repo.url, confirmed) },
+            onCancel = downloadVm::cancel,
+            onDismiss = downloadVm::dismiss,
+            onRequireWifiChange = downloadVm::setRequireWifi,
+        )
     BoxWithConstraints(Modifier.fillMaxSize().background(FleetColors.Background)) {
         val wide = maxWidth >= WideLayoutMinWidth
         if (wide) {
@@ -76,7 +103,7 @@ fun StoreApp() {
                     }
                 },
             ) {
-                SectionScaffold(selected, catalogState, catalogVm::refresh, { selected = it }, onMenu = null)
+                SectionScaffold(selected, catalogState, actions, { selected = it }, onMenu = null)
             }
         } else {
             val drawerState = rememberDrawerState(DrawerValue.Closed)
@@ -92,7 +119,7 @@ fun StoreApp() {
                     }
                 },
             ) {
-                SectionScaffold(selected, catalogState, catalogVm::refresh, { selected = it }, onMenu = { scope.launch { drawerState.open() } })
+                SectionScaffold(selected, catalogState, actions, { selected = it }, onMenu = { scope.launch { drawerState.open() } })
             }
         }
     }
@@ -144,7 +171,7 @@ private fun DrawerContent(
 private fun SectionScaffold(
     section: Section,
     catalogState: CatalogUiState,
-    onSync: () -> Unit,
+    actions: ScreenActions,
     onNavigate: (Section) -> Unit,
     onMenu: (() -> Unit)?,
 ) {
@@ -171,8 +198,16 @@ private fun SectionScaffold(
     ) { padding ->
         Box(Modifier.padding(padding).fillMaxSize()) {
             when (section) {
-                Section.Repositories -> RepositoriesScreen(catalogState, onSync)
-                Section.AllApps -> AppListScreen(catalogState) { onNavigate(Section.Repositories) }
+                Section.Repositories -> RepositoriesScreen(catalogState, actions.onSync)
+                Section.AllApps ->
+                    AppListScreen(
+                        catalogState,
+                        actions.downloads,
+                        actions.onDownload,
+                        actions.onCancel,
+                        actions.onDismiss,
+                    ) { onNavigate(Section.Repositories) }
+                Section.Settings -> SettingsScreen(actions.requireWifi, actions.onRequireWifiChange)
                 else -> SectionPlaceholder(section)
             }
         }
