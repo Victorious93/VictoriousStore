@@ -34,10 +34,10 @@ enum class Section(
     Categories("Categories", Icons.Filled.Menu, SectionStatus.Planned, "Browse apps by category."),
     Updates("Updates", Icons.Filled.Refresh, SectionStatus.Planned, "Update checks, channels, pinning and history."),
     Installed("Installed applications", Icons.Filled.CheckCircle, SectionStatus.Planned, "Apps on this device and their versions."),
-    Downloads("Downloads", Icons.Filled.KeyboardArrowDown, SectionStatus.Planned, "Queue, pause, resume and checksum checks."),
+    Downloads("Downloads", Icons.Filled.KeyboardArrowDown, SectionStatus.InProgress, "Queue, pause, resume and checksum checks."),
     Favorites("Favorites", Icons.Filled.Favorite, SectionStatus.Planned, "Apps you starred."),
     Repositories("Repositories", Icons.Filled.LocationOn, SectionStatus.InProgress, "Trusted repositories and their signing fingerprints."),
     Fleet("Fleet applications", Icons.Filled.Build, SectionStatus.Planned, "Optional Victorious Framework integrations."),
-    Settings("Settings", Icons.Filled.Settings, SectionStatus.Planned, "Network, storage and update preferences."),
+    Settings("Settings", Icons.Filled.Settings, SectionStatus.InProgress, "Network, storage and update preferences."),
     Security("Security and privacy", Icons.Filled.Lock, SectionStatus.Planned, "Permissions, signer changes and the audit log."),
 }

@@ -17,7 +17,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.victorious.store.download.DownloadUiState
 import com.victorious.store.repo.CatalogApp
+import com.victorious.store.repo.CatalogVersion
 import com.victorious.store.repo.CatalogUiState
 import com.victorious.store.repo.Freshness
 import com.victorious.store.ui.theme.FleetColors
@@ -81,6 +83,10 @@ fun RepositoriesScreen(
 @Composable
 fun AppListScreen(
     state: CatalogUiState,
+    downloads: Map<String, DownloadUiState>,
+    onDownload: (CatalogVersion, Boolean) -> Unit,
+    onCancel: (CatalogVersion) -> Unit,
+    onDismiss: (CatalogVersion) -> Unit,
     onGoToRepositories: () -> Unit,
 ) {
     val apps = state.catalog?.apps.orEmpty()
@@ -99,12 +105,20 @@ fun AppListScreen(
         contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        items(apps, key = { it.packageName }) { app -> AppRow(app) }
+        items(apps, key = { it.packageName }) { app ->
+            AppRow(app, app.suggested?.let { downloads[it.apkSha256] }, onDownload, onCancel, onDismiss)
+        }
     }
 }
 
 @Composable
-private fun AppRow(app: CatalogApp) {
+private fun AppRow(
+    app: CatalogApp,
+    download: DownloadUiState?,
+    onDownload: (CatalogVersion, Boolean) -> Unit,
+    onCancel: (CatalogVersion) -> Unit,
+    onDismiss: (CatalogVersion) -> Unit,
+) {
     val v = app.suggested
     Card(colors = CardDefaults.cardColors(containerColor = FleetColors.Surface)) {
         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -120,6 +134,13 @@ private fun AppRow(app: CatalogApp) {
                 v.signerSha256.firstOrNull()?.let {
                     Text("App signer: ${it.take(16)}...", style = MaterialTheme.typography.bodySmall, color = FleetColors.Muted)
                 }
+                DownloadControls(
+                    version = v,
+                    state = download,
+                    onDownload = { confirmed -> onDownload(v, confirmed) },
+                    onCancel = { onCancel(v) },
+                    onDismiss = { onDismiss(v) },
+                )
             }
         }
     }
