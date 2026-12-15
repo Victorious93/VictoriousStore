@@ -55,6 +55,7 @@ class IndexSyncTest {
             val v = launch.suggested!!
             assertEquals("0.1.0", v.versionName)
             assertEquals("${repo.url}/victorlaunch-debug-latest.apk", v.apkUrl)
+            assertEquals(CatalogApp.CHANNEL_UNSPECIFIED, v.channel)
             assertEquals("9469ffb1935d32bba633cc3b0944fd6c7cc1ddecab5090a24e2cee289b3d2be9", v.apkSha256)
             assertEquals(listOf("b99aafe2c1418b5d64aa0d4bac61fcf7a7ba814435e0ef89e8aa55be564e4a69"), v.signerSha256)
             assertEquals(26, v.minSdk)

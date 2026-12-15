@@ -12,9 +12,9 @@
   <a href="https://victorious-framework.pages.dev"><img alt="Victorious Framework" src="https://img.shields.io/badge/Victorious-Framework-FF2BD6?style=flat-square&labelColor=0B0F1A"></a>
 </p>
 
-> **Status: early development.** There is no app and no release yet. Nothing in the
-> feature table below is **Available** until it is built, tested and verified. This README
-> will be updated as that changes.
+> **Status: debug preview.** CI builds an Android APK that can sync the signed Fleet
+> catalog and download APKs with size and checksum checks. Live device testing is still
+> pending. There is no public release, app installation, or update support yet.
 
 ## What it is
 
