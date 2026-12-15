@@ -12,9 +12,16 @@ Built by Victorious. Status words: **Requested**, **Proposed**, **Implemented**,
 | HTTPS-only fetcher with size caps | Yes | Yes | Not tested | No | Redirects must stay on HTTPS |
 | Offline cache (re-verified on every load) | Yes | Yes | Not tested | No | |
 | App list and repository screens | Yes | Yes | Not tested | No | |
-| Downloads, install, updates, security center, other sources | No | No | No | No | Planned |
+| APK download manager: HTTPS-only, from index URLs only, size + SHA-256 check, delete on mismatch | Yes | Yes | Unit tests (fake server) | No | Not run against the real server or on a device |
+| Resume, cancel (deletes partial), progress, speed, ETA, free-space check | Yes | Yes | Unit tests for resume, restart, cancel cleanup, storage | No | Progress UI never seen on a device |
+| Network policy: warn over 100 MB on mobile data, optional Wi-Fi-only setting | Yes | Yes | Unit tests for the decision logic | No | The ConnectivityManager reading (metered vs unmetered) is untested on a device |
+| Install, updates, security center, other sources | No | No | No | No | Planned. Install belongs to directive Phase 3 but is deliberately left out of this step |
 
 ## Known limits
+
+- Downloads only run while the app is open. Background downloads, notifications and WorkManager are not built.
+- Only one APK version per app is offered (the newest stable). Channels are not built yet.
+- A downloaded file is only saved and checked. Nothing installs it, and the app signer is not checked against the signed APK yet (that needs the install step).
 
 - Only the fleet-fdroid repo is supported, and its pin is built in. Adding other repos is planned.
 - Only index-v2 is read (the repo serves it). index-v1 is not used: its jar uses SHA-1 digests.

@@ -43,7 +43,7 @@ but it is not usable yet. **Planned** = not started.
 | fleet-fdroid catalog sync | Fetch the signed F-Droid index, verify it, show the app list | In progress (code and unit tests exist; not yet checked on a device) |
 | Repository signature and fingerprint checks | Pinned signer, signed index checks, freshness checks | In progress (fleet-fdroid only) |
 | App detail pages | Version, size, SHA-256, permissions, signing info, release notes | Planned |
-| Download manager | Queue, pause/resume, retry, Wi-Fi only, checksum check | Planned |
+| Download manager | HTTPS-only, size and SHA-256 check, resume, cancel, Wi-Fi only, mobile data warning over 100 MB. Queue, retry policy and background downloads still to do | In progress (code and unit tests exist; not checked on a device) |
 | Standard install | Android PackageInstaller, user-confirmed, certificate continuity | Planned |
 | Update engine | Manual and scheduled checks, channels, pinning, ignore a version | Planned |
 | More sources | Other F-Droid repos, GitHub and GitLab releases, direct APK URLs | Planned |
