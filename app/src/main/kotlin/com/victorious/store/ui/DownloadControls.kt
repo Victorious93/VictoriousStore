@@ -86,11 +86,14 @@ fun DownloadControls(
             }
 
             is DownloadUiState.Done -> {
-                Text(
-                    "Saved and verified: size and SHA-256 match the signed index. Install is not built yet.",
-                    color = FleetColors.Cyan,
-                    style = MaterialTheme.typography.bodyMedium,
-                )
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    NeonLottie(NeonAnimation.DownloadComplete, size = 44.dp)
+                    Text(
+                        "Saved and verified: size and SHA-256 match the signed index. Install is not built yet.",
+                        color = FleetColors.Cyan,
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
+                }
                 OutlinedButton(onClick = onDismiss) { Text("OK", color = FleetColors.Cyan) }
             }
 

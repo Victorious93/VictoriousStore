@@ -114,4 +114,10 @@ Built by **Victorious** for the [Victorious Framework](https://victorious-framew
 fleet. Thanks to the F-Droid, Obtainium and Aurora Store projects for the ideas this
 project learns from.
 
+Third-party libraries:
+
+- [Lottie for Android](https://github.com/airbnb/lottie-android) (lottie-compose), Apache-2.0.
+  Used for the small neon loading, empty-list and download-complete animations. The
+  animation files are made by Victorious and bundled in the app.
+
 License: not chosen yet. It will be added in a separate change.

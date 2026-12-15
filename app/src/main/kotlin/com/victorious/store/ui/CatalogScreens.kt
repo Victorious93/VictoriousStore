@@ -2,6 +2,7 @@ package com.victorious.store.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -15,6 +16,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.victorious.store.download.DownloadUiState
@@ -50,7 +52,11 @@ fun RepositoriesScreen(
                 Text(state.repo.signerFingerprint.pretty(), style = MaterialTheme.typography.bodySmall, color = FleetColors.OnBackground)
                 Spacer(Modifier.height(4.dp))
                 when {
-                    state.syncing -> Text("Syncing and verifying...", color = FleetColors.Cyan)
+                    state.syncing ->
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            NeonLottie(NeonAnimation.Loading, size = 36.dp, description = "Syncing and verifying the repository")
+                            Text("Syncing and verifying...", color = FleetColors.Cyan)
+                        }
                     catalog == null -> Text("Not synced yet.", color = FleetColors.Muted)
                     else -> {
                         val stale = Freshness.isStale(catalog.indexTimestampMs, System.currentTimeMillis())
@@ -91,8 +97,21 @@ fun AppListScreen(
 ) {
     val apps = state.catalog?.apps.orEmpty()
     if (apps.isEmpty()) {
-        Column(Modifier.fillMaxWidth().padding(24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text("No catalog yet. Sync the repository first.", color = FleetColors.OnBackground)
+        Column(
+            Modifier.fillMaxWidth().padding(24.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            if (state.syncing) {
+                NeonLottie(NeonAnimation.Loading, size = 96.dp, description = "Loading the app list")
+                Text("Loading the app list...", color = FleetColors.Cyan)
+            } else {
+                NeonLottie(NeonAnimation.Empty, size = 120.dp, description = "No apps to show")
+                Text(
+                    if (state.catalog == null) "No catalog yet. Sync the repository first." else "No apps in this repository.",
+                    color = FleetColors.OnBackground,
+                )
+            }
             Button(
                 onClick = onGoToRepositories,
                 colors = ButtonDefaults.buttonColors(containerColor = FleetColors.Magenta, contentColor = FleetColors.Background),
