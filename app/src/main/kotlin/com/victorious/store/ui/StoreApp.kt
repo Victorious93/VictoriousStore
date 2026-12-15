@@ -43,6 +43,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.victorious.store.repo.CatalogUiState
+import com.victorious.store.repo.CatalogViewModel
 import com.victorious.store.ui.theme.FleetColors
 import kotlinx.coroutines.launch
 
@@ -57,6 +61,8 @@ private val WideLayoutMinWidth = 840.dp
 @Composable
 fun StoreApp() {
     var selected by rememberSaveable { mutableStateOf(Section.Home) }
+    val catalogVm: CatalogViewModel = viewModel()
+    val catalogState by catalogVm.state.collectAsStateWithLifecycle()
     BoxWithConstraints(Modifier.fillMaxSize().background(FleetColors.Background)) {
         val wide = maxWidth >= WideLayoutMinWidth
         if (wide) {
@@ -70,7 +76,7 @@ fun StoreApp() {
                     }
                 },
             ) {
-                SectionScaffold(selected, onMenu = null)
+                SectionScaffold(selected, catalogState, catalogVm::refresh, { selected = it }, onMenu = null)
             }
         } else {
             val drawerState = rememberDrawerState(DrawerValue.Closed)
@@ -86,7 +92,7 @@ fun StoreApp() {
                     }
                 },
             ) {
-                SectionScaffold(selected, onMenu = { scope.launch { drawerState.open() } })
+                SectionScaffold(selected, catalogState, catalogVm::refresh, { selected = it }, onMenu = { scope.launch { drawerState.open() } })
             }
         }
     }
@@ -137,6 +143,9 @@ private fun DrawerContent(
 @Composable
 private fun SectionScaffold(
     section: Section,
+    catalogState: CatalogUiState,
+    onSync: () -> Unit,
+    onNavigate: (Section) -> Unit,
     onMenu: (() -> Unit)?,
 ) {
     Scaffold(
@@ -161,7 +170,11 @@ private fun SectionScaffold(
         },
     ) { padding ->
         Box(Modifier.padding(padding).fillMaxSize()) {
-            SectionPlaceholder(section)
+            when (section) {
+                Section.Repositories -> RepositoriesScreen(catalogState, onSync)
+                Section.AllApps -> AppListScreen(catalogState) { onNavigate(Section.Repositories) }
+                else -> SectionPlaceholder(section)
+            }
         }
     }
 }

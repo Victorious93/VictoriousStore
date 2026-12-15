@@ -40,8 +40,8 @@ but it is not usable yet. **Planned** = not started.
 | --- | --- | --- |
 | App skeleton and fleet dark neon theme | Kotlin + Jetpack Compose + Material 3, dark by default | In progress |
 | Debug APK build in CI | GitHub Actions builds an installable debug APK | In progress |
-| fleet-fdroid catalog sync | Fetch and parse the signed F-Droid index, show the app list | In progress |
-| Repository signature and fingerprint checks | Trusted repo fingerprints, signed index checks, freshness checks | In progress |
+| fleet-fdroid catalog sync | Fetch the signed F-Droid index, verify it, show the app list | In progress (code and unit tests exist; not yet checked on a device) |
+| Repository signature and fingerprint checks | Pinned signer, signed index checks, freshness checks | In progress (fleet-fdroid only) |
 | App detail pages | Version, size, SHA-256, permissions, signing info, release notes | Planned |
 | Download manager | Queue, pause/resume, retry, Wi-Fi only, checksum check | Planned |
 | Standard install | Android PackageInstaller, user-confirmed, certificate continuity | Planned |
@@ -71,9 +71,25 @@ These are design rules for the app. They are goals until the code exists and is 
 
 ## Build
 
-There is no Android project in this repository yet. The first one is planned as a separate
-pull request. Planned tools: JDK 17, Android SDK 35, Gradle wrapper. This section will
-list exact commands once the project exists. Heavy builds are not run on the repo host.
+Needs JDK 17 and the Android SDK (platform 35). Then:
+
+```
+./gradlew testDebugUnitTest lintDebug assembleDebug
+```
+
+The debug APK is written to `app/build/outputs/apk/debug/`. CI runs the same steps and uploads the
+APK and its SHA-256 as a build artifact. It is a debug-signed build, not a release.
+See [DEVELOPMENT_STATUS.md](DEVELOPMENT_STATUS.md) for exactly what is built, tested and verified.
+
+## How the fleet repository is checked
+
+1. Download `entry.jar` over HTTPS.
+2. Check its jar signature, and that the signing certificate SHA-256 equals the pinned
+   fingerprint `C4:36:CD:94:36:9B:A5:0B:04:1F:88:59:17:52:D2:28:D1:F7:08:3E:0A:C8:A1:38:E1:F8:06:BF:28:98:FF:7A`.
+3. Read the signed `entry.json`, download `index-v2.json`, and check its size and SHA-256 against it.
+4. Refuse an index older than the last one accepted, or from the future.
+
+If any step fails, the repository data is refused. There is no skip-the-check fallback.
 
 ## Roadmap
 

@@ -6,7 +6,7 @@ import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Menu
@@ -30,7 +30,7 @@ enum class Section(
 ) {
     Home("Home", Icons.Filled.Home, SectionStatus.InProgress, "Featured, recent and updated apps will show here."),
     Discover("Discover", Icons.Filled.Search, SectionStatus.Planned, "Local, tracking-free recommendations."),
-    AllApps("All applications", Icons.Filled.List, SectionStatus.Planned, "Every app from your trusted repositories."),
+    AllApps("All applications", Icons.AutoMirrored.Filled.List, SectionStatus.InProgress, "Every app from your trusted repositories."),
     Categories("Categories", Icons.Filled.Menu, SectionStatus.Planned, "Browse apps by category."),
     Updates("Updates", Icons.Filled.Refresh, SectionStatus.Planned, "Update checks, channels, pinning and history."),
     Installed("Installed applications", Icons.Filled.CheckCircle, SectionStatus.Planned, "Apps on this device and their versions."),
