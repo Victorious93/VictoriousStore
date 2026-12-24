@@ -37,7 +37,7 @@ enum class Section(
     Downloads("Downloads", Icons.Filled.KeyboardArrowDown, SectionStatus.InProgress, "Queue, pause, resume and checksum checks."),
     Favorites("Favorites", Icons.Filled.Favorite, SectionStatus.Planned, "Apps you starred."),
     Repositories("Repositories", Icons.Filled.LocationOn, SectionStatus.InProgress, "Trusted repositories and their signing fingerprints."),
-    Fleet("Fleet applications", Icons.Filled.Build, SectionStatus.Planned, "Optional Victorious Framework integrations."),
+    Fleet("Fleet applications", Icons.Filled.Build, SectionStatus.InProgress, "Review and export bundled extensions."),
     Settings("Settings", Icons.Filled.Settings, SectionStatus.InProgress, "Network, storage and update preferences."),
     Security("Security and privacy", Icons.Filled.Lock, SectionStatus.Planned, "Permissions, signer changes and the audit log."),
 }
