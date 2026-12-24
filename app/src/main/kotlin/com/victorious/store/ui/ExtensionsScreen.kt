@@ -1,6 +1,7 @@
 package com.victorious.store.ui
 
 import android.app.Application
+import android.content.ActivityNotFoundException
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -43,6 +44,10 @@ internal class ExtensionsViewModel(app: Application) : AndroidViewModel(app) {
                 status = "Bundled examples failed validation. Export is disabled."
             }
         }
+    }
+
+    fun pickerUnavailable() {
+        status = "No document picker is available. Enable a document provider to save files."
     }
 
     fun save(filename: String?, uri: Uri?) {
@@ -99,7 +104,7 @@ internal fun ExtensionsScreen(vm: ExtensionsViewModel = viewModel()) {
             contentPadding = PaddingValues(vertical = 16.dp),
         ) {
             item {
-                Text("Offline examples", style = MaterialTheme.typography.titleLarge)
+                Text("Offline extension examples", style = MaterialTheme.typography.titleLarge)
                 Text("These unsigned files grant no access. Keep their filenames and select all required files together for review in the host app.")
             }
             if (shown.isEmpty() && entries.isNotEmpty()) item { Text("No matches. Try a different search.") }
@@ -122,7 +127,12 @@ internal fun ExtensionsScreen(vm: ExtensionsViewModel = viewModel()) {
                                 enabled = !vm.busy && pending == null,
                                 onClick = {
                                     pending = file.filename
-                                    picker.launch(file.filename)
+                                    try {
+                                        picker.launch(file.filename)
+                                    } catch (_: ActivityNotFoundException) {
+                                        pending = null
+                                        vm.pickerUnavailable()
+                                    }
                                 },
                             ) { Text("Save " + file.filename) }
                         }

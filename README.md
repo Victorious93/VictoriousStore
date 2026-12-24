@@ -18,7 +18,7 @@
 
 ## Offline extension examples
 
-Open **Extensions** without syncing a repository. Search for VictorRoot, VictorFiles or
+Open **Fleet applications** without syncing a repository. Search for VictorRoot, VictorFiles or
 VictorSuite, inspect requests and exact dependencies, and save each example with
 the Android document picker. Store compares each saved file byte for byte with
 the reviewed asset. Use a local destination for offline use.
