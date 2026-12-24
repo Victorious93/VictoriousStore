@@ -31,6 +31,7 @@ enum class Section(
     Home("Home", Icons.Filled.Home, SectionStatus.InProgress, "Featured, recent and updated apps will show here."),
     Discover("Discover", Icons.Filled.Search, SectionStatus.Planned, "Local, tracking-free recommendations."),
     AllApps("All applications", Icons.AutoMirrored.Filled.List, SectionStatus.InProgress, "Every app from your trusted repositories."),
+    Extensions("Extensions", Icons.Filled.Build, SectionStatus.InProgress, "Review and export bundled examples."),
     Categories("Categories", Icons.Filled.Menu, SectionStatus.Planned, "Browse apps by category."),
     Updates("Updates", Icons.Filled.Refresh, SectionStatus.Planned, "Update checks, channels, pinning and history."),
     Installed("Installed applications", Icons.Filled.CheckCircle, SectionStatus.Planned, "Apps on this device and their versions."),

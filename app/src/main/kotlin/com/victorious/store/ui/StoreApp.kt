@@ -198,6 +198,7 @@ private fun SectionScaffold(
     ) { padding ->
         Box(Modifier.padding(padding).fillMaxSize()) {
             when (section) {
+                Section.Extensions -> ExtensionsScreen()
                 Section.Repositories -> RepositoriesScreen(catalogState, actions.onSync)
                 Section.AllApps ->
                     AppListScreen(

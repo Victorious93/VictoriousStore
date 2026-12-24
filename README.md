@@ -16,6 +16,22 @@
 > catalog and download APKs with size and checksum checks. Live device testing is still
 > pending. There is no public release, app installation, or update support yet.
 
+## Offline extension examples
+
+Open **Extensions** without syncing a repository. Search for VictorRoot, VictorFiles or
+VictorSuite, inspect requests and exact dependencies, and save each example with
+the Android document picker. Store compares each saved file byte for byte with
+the reviewed asset. Use a local destination for offline use.
+
+For VictorRoot Review, save both `health.vext` and `review.vflow` and select
+them together in a compatible host. These unsigned examples demonstrate the
+format. A digest does not establish publisher identity. Store never executes
+packages or grants their requests.
+
+The five examples and Kotlin validator come from
+[VictorExtensions at 200929f](https://github.com/Victorious93/victorious-fleet/tree/200929f1ce9b6a08691ab892005e4f73fe5b3115/victor-extensions).
+Update them together and run `./gradlew testDebugUnitTest lintDebug assembleDebug`.
+
 ## What it is
 
 Victorious Store is meant to find, download, verify, install and update Android apps. It

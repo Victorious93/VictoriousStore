@@ -40,6 +40,8 @@ android {
         compose = true
     }
 
+    sourceSets.getByName("test").resources.srcDir("src/main/assets")
+
     lint {
         abortOnError = true
         warningsAsErrors = false
@@ -47,6 +49,7 @@ android {
 }
 
 dependencies {
+    implementation("com.google.code.gson:gson:2.13.2")
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
