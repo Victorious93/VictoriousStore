@@ -10,7 +10,7 @@ data class TrustedRepo(
     val signerFingerprint: Fingerprint,
 ) {
     companion object {
-        /** Don's fleet F-Droid repository. The fingerprint is the SHA-256 of its signing certificate. */
+        /** The Victorious fleet F-Droid repository. The fingerprint is the SHA-256 of its signing certificate. */
         val FleetFdroid =
             TrustedRepo(
                 id = "fleet-fdroid",

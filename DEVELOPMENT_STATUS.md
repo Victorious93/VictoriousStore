@@ -28,5 +28,5 @@ Built by Victorious. Status words: **Requested**, **Proposed**, **Implemented**,
 - Foreground downloads enforce the listed file size and APK SHA-256. The catalog carries the app signer, but APK signer continuity, installation, and updates are not built yet.
 - The index carries no summary, description, license or screenshots for the fleet apps today (license shows "Unknown" upstream).
 - The launcher icon is a placeholder, not the brand logo.
-- No license file is chosen yet (needs Don).
+- No license file is chosen yet (needs the owner).
 - Some fleet APKs are big (DroidCommand AI is about 404 MB). Download handling must account for that.
