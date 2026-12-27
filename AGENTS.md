@@ -15,7 +15,11 @@ Shared fleet standard: [victorious-fleet CLAUDE.md](https://github.com/Victoriou
 
 Concrete work an agent can pick up. Re-check the default branch, open pull requests, and these sources before starting, because another agent may already be on the item.
 
-- No open issue is filed. Read `README.md` and the open pull requests, then pick the next unfinished item recorded there and name it in your pull request.
+- Audit. Read the fleet repos and the fleet-fdroid index. *(in progress)* (from `README.md`)
+- Core catalog. App skeleton, theme, CI, signed fleet-fdroid index sync. (from `README.md`)
+- Downloads and standard install. (from `README.md`)
+- Updates and installed-app tracking. (from `README.md`)
+- Repository security and app verification. (from `README.md`)
 
 ## Fleet rules for coding agents
 
